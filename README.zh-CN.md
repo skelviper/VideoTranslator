@@ -33,7 +33,18 @@
 
 ## 安装
 
-建议使用虚拟环境，然后安装依赖：
+Conda（推荐）：
+
+```bash
+conda env create -f env.yaml
+conda activate whisper
+```
+
+说明：
+- 仓库提供的 `env.yaml` 已包含支持 CUDA 的 PyTorch 与相关依赖。如为纯 CPU 环境或你的 CUDA 版本不同，请按需修改 `env.yaml`，或使用下方 pip 方案。
+- 请确保系统已安装 `ffmpeg` 且在 PATH 中（例如 macOS: `brew install ffmpeg`）。
+
+pip 备用方案：
 
 ```bash
 python -m venv .venv

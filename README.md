@@ -33,7 +33,18 @@ GPU is optional. Torch + faster‑whisper and MarianMT will automatically use CU
 
 ## Install
 
-Create a virtual environment (recommended), then install dependencies:
+Conda (recommended):
+
+```bash
+conda env create -f env.yaml
+conda activate whisper
+```
+
+Notes:
+- The provided `env.yaml` includes CUDA-enabled PyTorch and dependencies. If you are on CPU-only or a different CUDA toolchain, adjust `env.yaml` accordingly or use the pip alternative below.
+- Ensure `ffmpeg` is installed and on PATH (e.g., macOS: `brew install ffmpeg`).
+
+Pip alternative:
 
 ```bash
 python -m venv .venv
